@@ -1,0 +1,180 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+}
+.welcome {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.05);
+}
+
+.welcome h2 {
+  margin: 0;
+  color: #111827;
+}
+
+.welcome p {
+  margin: 5px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+.notice-board {
+  margin-bottom: 20px;
+}
+
+.notice-board h3 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.notice {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.05);
+  border-left: 6px solid transparent;
+}
+
+.notice h4 {
+  margin: 0;
+  margin-bottom: 5px;
+}
+
+.notice p {
+  margin: 0;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* color variations */
+.notice.red {
+  border-left-color: #ef4444;
+}
+
+.notice.yellow {
+  border-left-color: #facc15;
+}
+/* Layout */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #111827;
+  color: white;
+  padding: 20px;
+}
+
+.logo {
+  color: #facc15;
+  margin-bottom: 5px;
+}
+
+.tag {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #1f2937;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sidebar button:hover {
+  background: #facc15;
+  color: black;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Topbar */
+.topbar {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Sections */
+.section {
+  display: none;
+}
+
+.section.active {
+  display: block;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+}
+
+.blue { background: #688dc9; }
+.pink { background: #d56ba0; }
+.green { background: #4adcab; }
+.purple { background: #8e6ddd; }
+
+/* List */
+.list {
+  margin-top: 15px;
+}
+
+.item {
+  background: rgb(100, 81, 81);
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  box-shadow: 0 5px 12px rgba(173, 50, 50, 0.05);
+}
+.link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: 0.2s;
+}
+
+.link:hover {
+  transform: translateX(5px);
+  background: #02341a;
+}
+
+.item {
+  cursor: pointer;
+}
+
+/* RESPONSIVE (simple) */
+@media (max-width: 768px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sidebar {
+    width: 180px;
+  }
+}
